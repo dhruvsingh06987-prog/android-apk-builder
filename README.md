@@ -1,6 +1,7 @@
 # 📱 Android APK Builder - No Android Studio Required!
 
-[![Build Status](https://github.com/wasishah33/android-apk-builder/actions/workflows/android-build.yml/badge.svg?branch=main)](https://github.com/wasishah33/android-apk-builder/actions/workflows/android-build.yml)
+[![Build Status]
+(https://github.com/wasishah33/android-apk-builder/actions/workflows/android-build.yml/badge.svg?branch=main)](https://github.com/wasishah33/android-apk-builder/actions/workflows/android-build.yml)
 [![License](https://img.shields.io/github/license/wasishah33/android-apk-builder)](LICENSE)
 [![Stars](https://img.shields.io/github/stars/wasishah33/android-apk-builder?style=social)](https://github.com/wasishah33/android-apk-builder/stargazers)
 [![Forks](https://img.shields.io/github/forks/wasishah33/android-apk-builder?style=social)](https://github.com/wasishah33/android-apk-builder/network/members)
