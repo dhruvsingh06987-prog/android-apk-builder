@@ -20,7 +20,9 @@ jobs:
           java-version: '17'
 
       - name: Download Gradle Wrapper
-        run: curl -L -o gradle/wrapper/gradle-wrapper.jar https://raw.githubusercontent.com/wasishah33/android-apk-builder/main/gradle/wrapper/gradle-wrapper.jar
+        run: |
+          mkdir -p gradle/wrapper
+          curl -L -o gradle/wrapper/gradle-wrapper.jar https://raw.githubusercontent.com/wasishah33/android-apk-builder/main/gradle/wrapper/gradle-wrapper.jar
 
       - name: Grant execute permission
         run: chmod +x gradlew
